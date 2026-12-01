@@ -1,6 +1,6 @@
 # @ia-erp/medusa-payment-mercadopago
 
-[![npm](https://img.shields.io/npm/v/@ia-erp/medusa-payment-mercadopago)](https://www.npmjs.com/package/@ia-erp/medusa-payment-mercadopago) [![CI](https://github.com/KSS-Develop/medusa-payment-mercadopago/actions/workflows/ci.yml/badge.svg)](https://github.com/KSS-Develop/medusa-payment-mercadopago/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@ia-erp/medusa-payment-mercadopago)](https://www.npmjs.com/package/@ia-erp/medusa-payment-mercadopago) [![CI](https://github.com/IA-ERP/medusa-payment-mercadopago/actions/workflows/ci.yml/badge.svg)](https://github.com/IA-ERP/medusa-payment-mercadopago/actions/workflows/ci.yml)
 
 Mercado Pago **Checkout Pro** para **Medusa v2**: Argentina, Brasil, Chile, Colombia, México, Perú y Uruguay en un solo paquete. Hecho por
 [IA ERP](https://ia-erp.cl), desarrollador certificado de Mercado Pago (Partners Program, Checkout Pro).
@@ -17,8 +17,8 @@ Mercado Pago **Checkout Pro** para **Medusa v2**: Argentina, Brasil, Chile, Colo
 
 ## Starters listos
 
-- **Next.js** (Medusa DTC Starter con Mercado Pago, backend y tienda): https://github.com/KSS-Develop/medusa-mercadopago-starter-nextjs
-- **Astro 7** (backend Medusa y tienda liviana renderizada en el servidor): https://github.com/KSS-Develop/medusa-mercadopago-starter-astro
+- **Next.js** (Medusa DTC Starter con Mercado Pago, backend y tienda): https://github.com/IA-ERP/medusa-mercadopago-starter-nextjs
+- **Astro 7** (backend Medusa y tienda liviana renderizada en el servidor): https://github.com/IA-ERP/medusa-mercadopago-starter-astro
 
 ## Instalar
 

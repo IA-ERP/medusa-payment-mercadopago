@@ -75,11 +75,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KSS-Develop/medusa-payment-mercadopago.git"
+    "url": "git+https://github.com/IA-ERP/medusa-payment-mercadopago.git"
   },
-  "homepage": "https://github.com/KSS-Develop/medusa-payment-mercadopago#readme",
+  "homepage": "https://github.com/IA-ERP/medusa-payment-mercadopago#readme",
   "bugs": {
-    "url": "https://github.com/KSS-Develop/medusa-payment-mercadopago/issues"
+    "url": "https://github.com/IA-ERP/medusa-payment-mercadopago/issues"
   },
   "publishConfig": {
     "access": "public",
